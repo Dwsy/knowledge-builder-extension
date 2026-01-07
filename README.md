@@ -10,6 +10,22 @@ Knowledge Builder is an autonomous AI agent that builds comprehensive knowledge 
 - **Knowledge Base Skill**: Structured documentation system
 - **Natural Language**: Describe what you want, the AI does the rest
 
+## 🔗 Dependencies
+
+**Requires**: [Knowledge Base Skill](https://github.com/Dwsy/knowledge-base-skill)
+
+Knowledge Builder Extension depends on Knowledge Base Skill for all document management operations. Make sure to install Knowledge Base Skill first:
+
+```bash
+# Clone and set up Knowledge Base Skill
+git clone https://github.com/Dwsy/knowledge-base-skill.git
+cd knowledge-base-skill
+
+# Initialize in your project
+cd /path/to/your/project
+bun ~/.pi/agent/skills/knowledge-base/lib.ts init
+```
+
 ## 🚀 Quick Start
 
 ### Basic Usage (Foreground)
